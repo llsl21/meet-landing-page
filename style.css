@@ -1,0 +1,444 @@
+@font-face {
+  font-family: "RedHatDisplay";
+  src: url(/assets/fonts/RedHatDisplay.woff2) format("woff2");
+  font-style: normal;
+  font-weight: 500 900;
+}
+
+:root {
+  --cyan-300: hsl(192deg 90% 77%);
+  --cyan-600: hsl(192deg 37% 48%);
+  --cyan-600-alpha: hsl(192deg 37% 48% / 0.9);
+  --purple-300: hsl(268deg 100% 86%);
+  --purple-600: hsl(268deg 34% 53%);
+  --slate-300: hsl(240deg 18% 85%);
+  --slate-600: hsl(240deg 10% 57%);
+  --slate-900: hsl(240deg 21% 20%);
+  --white: hsl(0deg 0% 98%);
+
+  --text-preset-1: normal 900 calc(40 / 16 * 1rem) / 1.1 "RedHatDisplay",
+    sans-serif;
+  --text-preset-2: normal 900 calc(32 / 16 * 1rem) / 1.1 "RedHatDisplay",
+    sans-serif;
+  --text-preset-3: normal 900 calc(12 / 16 * 1rem) / 1.1 "RedHatDisplay",
+    sans-serif;
+  --text-preset-4: normal 500 calc(16 / 16 * 1rem) / 1.5 "RedHatDisplay",
+    sans-serif;
+  --text-preset-5: normal 900 calc(16 / 16 * 1rem) / 1.5 "RedHatDisplay",
+    sans-serif;
+
+  --letter-spacing: 4px;
+
+  --spacing-1400: calc(112 / 16 * 1rem);
+  --spacing-1000: calc(80 / 16 * 1rem);
+  --spacing-900: calc(72 / 16 * 1rem);
+  --spacing-800: calc(64 / 16 * 1rem);
+  --spacing-700: calc(56 / 16 * 1rem);
+  --spacing-500: calc(40 / 16 * 1rem);
+  --spacing-400: calc(32 / 16 * 1rem);
+  --spacing-300: calc(24 / 16 * 1rem);
+  --spacing-200: calc(16 / 16 * 1rem);
+  --spacing-100: calc(8 / 16 * 1rem);
+  --spacing-50: calc(4 / 16 * 1rem);
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "RedHatDisplay";
+  font-weight: 300;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+header {
+  padding-block-start: 48px;
+  display: flex;
+  justify-content: center;
+}
+
+.fv {
+  display: flex;
+  gap: 17px;
+  justify-content: center;
+  width: 433px;
+  flex-shrink: 0;
+}
+
+.fv-outer {
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  padding-block-start: 64px;
+}
+
+.fv-img-tablet {
+  display: none;
+}
+
+.overview {
+  margin-block: 48px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 305px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.overview h1 {
+  font: var(--text-preset-1);
+  color: var(--slate-900);
+}
+
+.overview p {
+  font: var(--text-preset-4);
+  color: var(--slate-600);
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  > * {
+  }
+
+  a {
+    background-color: var(--purple-600);
+    font: var(--text-preset-5);
+    text-decoration: none;
+    color: var(--white);
+    padding: 16px 40px;
+    border-radius: 29px;
+  }
+}
+
+.button {
+  border: none;
+  font: var(--text-preset-5);
+  color: var(--white);
+  padding: 16px 40px;
+  border-radius: 29px;
+}
+
+.button--cyan {
+  background-color: var(--cyan-600);
+  span {
+    color: var(--cyan-300);
+  }
+}
+
+.button--purple {
+  background-color: var(--purple-600);
+  span {
+    color: var(--purple-300);
+  }
+}
+
+.about {
+  max-width: 311px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  padding-block: 32px 64px;
+}
+
+.num-wrapper {
+  display: flex;
+  justify-content: center;
+  height: 136px;
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    width: 1px;
+    height: calc(100% - 56px);
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--slate-300);
+  }
+}
+
+.num {
+  background-color: var(--white);
+  color: var(--slate-600);
+  border-radius: 50%;
+  font: var(--text-preset-5);
+  width: 56px;
+  aspect-ratio: 1 / 1;
+  border: 1px solid var(--slate-300);
+  display: flex;
+  align-self: end;
+  justify-content: center;
+  align-items: center;
+}
+
+.about__imgs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  .about__img-wrapper {
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  > * {
+    width: calc(50% - 16px / 2);
+  }
+}
+
+.about__description-heading-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.about__description-sub-heading {
+  color: var(--cyan-600);
+  font: var(--text-preset-3);
+  letter-spacing: var(--letter-spacing);
+}
+
+.about__description-heading {
+  font: var(--text-preset-2);
+  color: var(--slate-900);
+}
+
+.about__description-text {
+  font: var(--text-preset-4);
+  color: var(--slate-600);
+}
+
+.about__description {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  text-align: center;
+}
+
+.experience {
+  margin-inline: auto;
+  padding: 64px 32px;
+  text-align: center;
+  position: relative;
+  margin-block-start: 108px;
+  background-repeat: no-repeat;
+  background-image: linear-gradient(
+      to right,
+      var(--cyan-600-alpha) 0,
+      var(--cyan-600-alpha) 100%
+    ),
+    url(/assets/tablet/image-footer.jpg);
+  /* background-size: auto 374px; */
+  background-size: cover;
+  background-position: top center;
+  background-clip: padding-box;
+}
+
+.experience__inner {
+  max-width: 311px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.experience__num-wrapper {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, calc(-80px - 28px));
+}
+
+.experience__heading {
+  font: var(--text-preset-2);
+  color: var(--white);
+}
+
+.experience__text {
+  font: var(--text-preset-4);
+  color: var(--white);
+}
+
+@media (width >= 768px) {
+  :root {
+    --text-preset-1: normal 900 calc(48 / 16 * 1rem) / 1.1 "RedHatDisplay",
+      sans-serif;
+    --text-preset-2: normal 900 calc(36 / 16 * 1rem) / 1.1 "RedHatDisplay",
+      sans-serif;
+    --text-preset-3: normal 900 calc(14 / 16 * 1rem) / 1.1 "RedHatDisplay",
+      sans-serif;
+    --text-preset-4: normal 500 calc(16 / 16 * 1rem) / 1.5 "RedHatDisplay",
+      sans-serif;
+  }
+
+  .fv {
+    width: 820px;
+    gap: 32px;
+  }
+  .fv-img-1 {
+    display: none;
+  }
+  .fv-img-2 {
+    display: none;
+  }
+  .fv-img-tablet {
+    display: block;
+  }
+
+  .overview {
+    margin-block: 72px 64px;
+    max-width: 448px;
+  }
+
+  .overview .buttons {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .about {
+    padding-block: 56px 64px;
+    max-width: 680px;
+  }
+
+  .about__imgs {
+    gap: 24px;
+
+    > * {
+      flex: 1 0 0;
+    }
+  }
+
+  .about__description {
+    max-width: 504px;
+    margin-inline: auto;
+  }
+
+  .about__description-heading-group {
+    max-width: 445px;
+    margin-inline: auto;
+  }
+
+  .experience__inner {
+    max-width: 504px;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .experience__button {
+    align-self: center;
+  }
+}
+
+@media (width >= 1440px) {
+  :root {
+    --text-preset-1: normal 900 calc(64 / 16 * 1rem) / 1.1 "RedHatDisplay",
+      sans-serif;
+    --text-preset-2: normal 900 calc(40 / 16 * 1rem) / 1.1 "RedHatDisplay",
+      sans-serif;
+    --text-preset-3: normal 900 calc(16 / 16 * 1rem) / 1.1 "RedHatDisplay",
+      sans-serif;
+    --text-preset-4: normal 500 calc(18 / 16 * 1rem) / 1.5 "RedHatDisplay",
+      sans-serif;
+  }
+
+  body {
+    /* background-image: url(/assets/desktop/image-hero-left.png),
+      url(/assets/desktop/image-hero-right.png);
+    background-repeat: no-repeat;
+    background-size: 394px auto;
+    background-position: left -26px top 172px, right -26px top 172px; */
+  }
+
+  header {
+    padding-block-start: 80px;
+  }
+
+  .fv-outer {
+    padding: 0;
+  }
+
+  .fv-img-1,
+  .fv-img-2 {
+    display: block;
+    position: absolute;
+  }
+
+  .fv-img-1 {
+    top: 172px;
+    left: 50%;
+    transform: translateX(calc(-720px - 27px));
+  }
+
+  .fv-img-2 {
+    top: 229px;
+    right: 50%;
+    transform: translateX(calc(720px + 27px));
+  }
+
+  .fv-img-tablet {
+    display: none;
+  }
+
+  .overview {
+    margin-block: 64px;
+    padding-block: 23px;
+    gap: 32px;
+  }
+
+  .about {
+    padding-block: 56px 72px;
+    max-width: 1120px;
+  }
+
+  .about__description {
+    max-width: 544px;
+  }
+
+  .experience {
+    padding-block: 112px;
+    background-image: linear-gradient(
+        to right,
+        var(--cyan-600-alpha) 0,
+        var(--cyan-600-alpha) 100%
+      ),
+      url(/assets/desktop/image-footer.jpg);
+    background-size: 100% auto;
+    background-position: center bottom;
+  }
+
+  .experience__inner {
+    flex-direction: row;
+    max-width: 1120px;
+    text-align: left;
+  }
+
+  .experience__heading {
+    width: 445px;
+  }
+
+  .experience__text {
+    width: 355px;
+  }
+
+  .experience__button {
+    width: 193px;
+    align-self: start;
+    margin-inline-start: auto;
+  }
+}

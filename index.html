@@ -1,31 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Meet landing page</title>
-</head>
-<body>
-  Meet makes it easy to connect with others face-to-face virtually and collaborate across any device.
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
 
-  Download v1.3
-  What is it?
+    <link rel="stylesheet" href="./style.css" />
 
-  01
-  Built for modern use
-
-  Smarter meetings, all in one place
-
-  Send messages, share files, show your screen, and record your meetings — all in one 
-  workspace. Control who can join with invite-only team access, data encryption, and data export.
-
-  02
-  Experience more together
-  Stay connected with reliable HD meetings and unlimited one-on-one and group video sessions.
-
-  Download v1.3
-</body>
+    <title>Frontend Mentor | Meet landing page</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo-wrapper">
+        <img src="./assets/logo.svg" alt="" />
+      </div>
+    </header>
+    <main>
+      <div class="fv-outer">
+        <div class="fv">
+          <div class="fv-img-1">
+            <img src="./assets/desktop/image-hero-left.png" alt="" />
+          </div>
+          <div class="fv-img-2">
+            <img src="./assets/desktop/image-hero-right.png" alt="" />
+          </div>
+          <div class="fv-img-tablet">
+            <img src="./assets/tablet/image-hero.png" alt="" />
+          </div>
+        </div>
+      </div>
+      <div class="overview">
+        <h1>Group Chat<br />for Everyone</h1>
+        <p>
+          Meet makes it easy to connect with others face-to-face virtually and
+          collaborate across any device.
+        </p>
+        <div class="buttons">
+          <button class="button button--cyan">
+            Download <span>v1.3</span>
+          </button>
+          <a href="">What is it?</a>
+        </div>
+      </div>
+      <section class="about">
+        <div class="about__num-wrapper num-wrapper">
+          <span class="about__num num">01</span>
+        </div>
+        <div class="about__imgs">
+          <div class="about__img-wrapper">
+            <img src="./assets/desktop/image-woman-in-videocall.jpg" alt="" />
+          </div>
+          <div class="about__img-wrapper">
+            <img src="./assets/desktop/image-women-videochatting.jpg" alt="" />
+          </div>
+          <div class="about__img-wrapper">
+            <img src="./assets/desktop/image-men-in-meeting.jpg" alt="" />
+          </div>
+          <div class="about__img-wrapper">
+            <img src="./assets/desktop/image-man-texting.jpg" alt="" />
+          </div>
+        </div>
+        <div class="about__description">
+          <div class="about__description-heading-group">
+            <div class="about__description-sub-heading">
+              BUILT FOR MODERN USE
+            </div>
+            <div class="about__description-heading">
+              Smarter meetings, all in one place
+            </div>
+          </div>
+          <p class="about__description-text">
+            Send messages, share files, show your screen, and record your
+            meetings — all in one workspace. Control who can join with
+            invite-only team access, data encryption, and data export.
+          </p>
+        </div>
+      </section>
+      <section class="experience">
+        <div class="experience__inner">
+          <div class="num-wrapper experience__num-wrapper">
+            <span class="experience__num num">02</span>
+          </div>
+          <div class="experience__heading">Experience more together</div>
+          <p class="experience__text">
+            Stay connected with reliable HD meetings and unlimited one-on-one
+            and group video sessions.
+          </p>
+          <button class="button button--purple experience__button">
+            Download <span>v1.3</span>
+          </button>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
